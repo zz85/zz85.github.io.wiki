@@ -16,6 +16,10 @@ List of (Free / Opensource) Apps I find useful
 
 - OBS
 
+
+- asciinema
+
+
 OS
 - tmux
 - cargo
