@@ -25,3 +25,9 @@ OS
 - cargo
 - bun
 - nvm
+
+
+Apps I liked but I no longer use or are no longer around
+- Picasa (super fast Photo editor)
+- vanbasco (midi player)
+- vnc
