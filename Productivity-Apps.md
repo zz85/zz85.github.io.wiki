@@ -26,6 +26,9 @@ OS
 - bun
 - nvm
 
+https://github.com/MonitorControl/MonitorControl#readme
+
+
 
 Apps I liked but I no longer use or are no longer around
 - Picasa (super fast Photo editor)
