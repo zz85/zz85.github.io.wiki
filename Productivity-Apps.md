@@ -7,6 +7,8 @@ List of (Free / Opensource) Apps I find useful
 - Spectacle - Windows management
 - TUI disk analyzer: https://github.com/imsnif/diskonaut
 - Bandwhich: https://github.com/imsnif/bandwhich
+- Time scribe
+- Background Music
 
 - VSCode
 - Brew
