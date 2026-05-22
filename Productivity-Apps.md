@@ -24,11 +24,15 @@ List of (Free / Opensource) Apps I find useful
 
 OS
 - tmux
-- cargo
+- cargo / rustup
 - bun
 - nvm
+- uv
 
-https://github.com/MonitorControl/MonitorControl#readme
+Mac
+- https://github.com/MonitorControl/MonitorControl#readme
+- homebrew/zerobrew
+
 
 
 
